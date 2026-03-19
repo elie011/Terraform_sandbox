@@ -14,7 +14,7 @@ provider "aws" {
 
 # Create a S3
 resource "aws_s3_bucket" "example" {
-  bucket = "hell-devops-pinkat"
+  bucket = "hell-devops-bucket"
 
   tags = {
     Name        = "hell-bucket"
