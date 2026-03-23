@@ -130,6 +130,7 @@ resource "aws_iam_role_policy_attachment" "ssm_managed_instance_core" {
   policy_arn = "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore"
 }
 
+# instance profile
 resource "aws_iam_instance_profile" "ec2_profile" {
   name = "hell-ec2-ssm-profile"
   role = aws_iam_role.ec2_ssm_role.name
@@ -153,6 +154,6 @@ resource "aws_instance" "main" {
   EOF
 
   tags = {
-    Name = "vinicius-instance"
+    Name = "hell-instance"
   }
 }
